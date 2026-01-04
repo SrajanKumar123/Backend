@@ -1,5 +1,5 @@
 import express from "express";
-import { createExpense, deleteData, displayData, singleView, updateData } from "../Controller/ExpenseController.js";
+import { createExpense, deleteData, displayData, singleView, updateData } from "../controller/ExpenseController.js";
 //instance
 const router=express.Router();
 //routess
